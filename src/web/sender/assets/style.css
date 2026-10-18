@@ -84,11 +84,60 @@ h2 {
 	border-bottom: 1px solid #222;
 	padding-bottom: 15px;
 	margin-bottom: 20px;
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
 }
-.userinfo a {
+.account-identity strong {
 	color: #ffa500;
-	text-decoration: none;
+}
+.account-form {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+.account-form[hidden],
+.account-btn[hidden] {
+	display: none;
+}
+.account-form label {
+	font-size: 0.85rem;
+	color: #aaa;
+}
+.account-form input {
+	width: 180px;
+	max-width: 100%;
+	background: #0a0a0a;
+	border: 1px solid #333;
+	color: #fff;
+	padding: 8px;
+	border-radius: 4px;
+}
+.account-form input:focus {
+	border-color: #ffa500;
+}
+.account-btn {
+	background: #1e1e1e;
+	color: #ffa500;
+	border: 1px solid #ffa500;
+	padding: 8px 10px;
 	font-weight: bold;
+	border-radius: 4px;
+	cursor: pointer;
+}
+.account-btn:hover {
+	background: #ffa500;
+	color: #000;
+}
+.account-btn:disabled {
+	opacity: 0.6;
+	cursor: wait;
+}
+.account-message {
+	color: #aaa;
+	font-size: 0.85rem;
 }
 
 .dashboard-grid {

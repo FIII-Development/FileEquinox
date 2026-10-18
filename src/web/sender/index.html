@@ -31,7 +31,20 @@
 
 		<div class="container">
 			<div class="userinfo">
-				Sharing as <a id="user" href="#">Anita Intan</a>
+				<div class="account-identity">
+					Account: <strong id="account-identity" aria-live="polite">Not signed in</strong>
+				</div>
+				<button type="button" class="account-btn" id="account-toggle">Sign in</button>
+				<button type="button" class="account-btn" id="account-signout" hidden>Sign out</button>
+				<form class="account-form" id="account-form" hidden>
+					<label for="account-email">Email</label>
+					<input id="account-email" name="email" type="email" autocomplete="email" required />
+					<label for="account-password">Password</label>
+					<input id="account-password" name="password" type="password" autocomplete="current-password" required />
+					<button type="submit" class="account-btn">Sign in</button>
+					<button type="button" class="account-btn" id="account-create">Create account</button>
+				</form>
+				<span class="account-message" id="account-message" role="status" aria-live="polite"></span>
 			</div>
 
 			<div class="dashboard-grid">
@@ -119,6 +132,11 @@
 			</div>
 		</div>
 
+		<script src="https://www.gstatic.com/firebasejs/12.5.0/firebase-app-compat.js"></script>
+		<script src="https://www.gstatic.com/firebasejs/12.5.0/firebase-auth-compat.js"></script>
+		<script src="logic/firebase-config.js"></script>
+		<script src="logic/firebase.js"></script>
+		<script src="logic/account.js"></script>
 		<script src="logic/index.js"></script>
 	</body>
 </html>

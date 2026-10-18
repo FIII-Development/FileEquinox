@@ -27,6 +27,15 @@ npm install
 npm start
 ```
 
+## Optional Sender Account
+
+The sender dashboard supports optional Firebase Email/Password accounts. Enable
+Email/Password under Firebase Authentication, then copy the web app's
+`apiKey`, `authDomain`, `projectId`, and `appId` into
+`src/web/sender/logic/firebase-config.js`. These are public client settings, not
+service-account credentials. The dashboard and public receiver continue to work
+while signed out.
+
 ## Build
 
 ```bash
