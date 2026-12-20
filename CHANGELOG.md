@@ -1,3 +1,18 @@
+# [1.3.0](https://github.com/FIII-Development/FileEquinox/compare/v1.2.0...v1.3.0) (2026-12-20)
+
+
+### Bug Fixes
+
+* App won't run in Debian based linux ([8cc423d](https://github.com/FIII-Development/FileEquinox/commit/8cc423d3032cf6fe871c4c8aac9450afda324e8d)), closes [#6](https://github.com/FIII-Development/FileEquinox/issues/6)
+* **deps:** force upgrade dependencies to fix vulnerabilities ([2e66ae6](https://github.com/FIII-Development/FileEquinox/commit/2e66ae62ed14c9e5227d2c395d07cd9cb65dca2a))
+* Icon not found ([6021ca0](https://github.com/FIII-Development/FileEquinox/commit/6021ca0e43f19ca30b919035e6a3f4af9fd82148))
+* The automated release is failing 🚨 ([27cb34f](https://github.com/FIII-Development/FileEquinox/commit/27cb34f5b2c5d1b023ff808c4d7ce63e1b929817)), closes [#7](https://github.com/FIII-Development/FileEquinox/issues/7)
+
+
+### Features
+
+* Add Firebase authentication ([fe534e7](https://github.com/FIII-Development/FileEquinox/commit/fe534e77dab73ebed08e42f50a3675b5ca3c4c3c))
+
 # [1.2.0](https://github.com/FIII-Development/FileEquinox/compare/v1.1.1...v1.2.0) (2026-08-17)
 
 
