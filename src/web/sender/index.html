@@ -4,7 +4,7 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>FileEquinox Host Dashboard</title>
-		<link rel="icon" type="image/svg+xml" href="icons/favicon.svg" />
+		<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 		<link rel="stylesheet" href="assets/style.css" />
 	</head>
 	<body>
@@ -32,19 +32,54 @@
 		<div class="container">
 			<div class="userinfo">
 				<div class="account-identity">
-					Account: <strong id="account-identity" aria-live="polite">Not signed in</strong>
+					Account:
+					<strong id="account-identity" aria-live="polite"
+						>Not signed in</strong
+					>
 				</div>
-				<button type="button" class="account-btn" id="account-toggle">Sign in</button>
-				<button type="button" class="account-btn" id="account-signout" hidden>Sign out</button>
+				<button type="button" class="account-btn" id="account-toggle">
+					Sign in
+				</button>
+				<button
+					type="button"
+					class="account-btn"
+					id="account-signout"
+					hidden
+				>
+					Sign out
+				</button>
 				<form class="account-form" id="account-form" hidden>
 					<label for="account-email">Email</label>
-					<input id="account-email" name="email" type="email" autocomplete="email" required />
+					<input
+						id="account-email"
+						name="email"
+						type="email"
+						autocomplete="email"
+						required
+					/>
 					<label for="account-password">Password</label>
-					<input id="account-password" name="password" type="password" autocomplete="current-password" required />
+					<input
+						id="account-password"
+						name="password"
+						type="password"
+						autocomplete="current-password"
+						required
+					/>
 					<button type="submit" class="account-btn">Sign in</button>
-					<button type="button" class="account-btn" id="account-create">Create account</button>
+					<button
+						type="button"
+						class="account-btn"
+						id="account-create"
+					>
+						Create account
+					</button>
 				</form>
-				<span class="account-message" id="account-message" role="status" aria-live="polite"></span>
+				<span
+					class="account-message"
+					id="account-message"
+					role="status"
+					aria-live="polite"
+				></span>
 			</div>
 
 			<div class="dashboard-grid">
