@@ -5,7 +5,7 @@
 	"productName": "File Equinox",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com"
+		"url": "https://github.com/FIII-Development/FileEquinox.git"
 	},
 	"bin": {
 		"file-equinox": "main.js"
